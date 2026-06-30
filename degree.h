@@ -6,6 +6,6 @@
 #ifndef C867PROJECT_DEGREE_H
 #define C867PROJECT_DEGREE_H
 
-enum {SECURITY, NETWORK, SOFTWARE};
+enum Degree {SECURITY, NETWORK, SOFTWARE}; // Type-Safe Enumeration
 
 #endif //C867PROJECT_DEGREE_H
