@@ -27,9 +27,9 @@ public:
     std::string getFirstName();
     std::string getLastName();
     std::string getEmailAddress();
-    int getAge();
+    int getAge() const;
     std::vector<int> getDaysInCourse();
-    Degree getDegreeProgram();
+    Degree getDegreeProgram() const;
 
     //Setter Prototypes
     void setStudentID(std::string);
