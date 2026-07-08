@@ -18,7 +18,7 @@ Roster::~Roster() {
 
     classRosterArray.clear();
 
-    std::cout << "You Roster was deleted" << std::endl;
+    std::cout << "\nYour Roster was deleted!" << std::endl;
 };
 
 //TODO: Create add() function
@@ -28,7 +28,7 @@ void Roster::add(std::string studentID, std::string firstName, std::string lastN
     classRosterArray.push_back(new Student(studentID, firstName, lastName, emailAddress, age, days,
         degreeProgram));
 
-    std::cout << "Added a new student" << std::endl;
+    //std::cout << "Added a new student" << std::endl;
 };
 
 //TODO: Create remove() function
@@ -41,7 +41,7 @@ void Roster::remove(std::string studentID) {
         }
     }
 
-    std::cout << "The student with ID: " << studentID << " was not found." << std::endl;
+    std::cout << "\nThe student with ID: " << studentID << " was not found." << std::endl;
 
 };
 
@@ -49,6 +49,7 @@ void Roster::remove(std::string studentID) {
 void Roster::printAll() const {
   for (Student* s: classRosterArray) {
     s->print();
+    std::cout << std::endl;
   }
 };
 
@@ -86,6 +87,9 @@ void Roster::printInvalidEmails() {
 //TODO: Create printByDegreeProgram()
 void Roster::printByDegreeProgram(Degree degreeProgram) {
     for (int i = 0; i < classRosterArray.size(); i++) {
-        if (classRosterArray.at(i)->getDegreeProgram() == degreeProgram) {classRosterArray.at(i)->print();}
+        if (classRosterArray.at(i)->getDegreeProgram() == degreeProgram) {
+            classRosterArray.at(i)->print();
+            std::cout << std::endl;
+        }
     }
 }
