@@ -44,7 +44,7 @@ public:
     Student(std::string student_id, std::string first_name, std::string last_name, std::string email_address, int age, std::vector<int> days_in_course, Degree degree_program);
 
     //Function Prototypes
-    void print(Student);
+    void print();
 
 
 };

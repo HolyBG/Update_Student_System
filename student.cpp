@@ -5,7 +5,7 @@
 #include "student.h"
 #include <iostream>
 
-//Constructor Logic
+//TODO: Constructor Logic
 Student::Student(std::string student_id, std::string first_name, std::string last_name, std::string email_address, int age, std::vector<int> days_in_course, Degree degree_program) {
     this->student_id = student_id;
     this->first_name = first_name;
@@ -15,7 +15,7 @@ Student::Student(std::string student_id, std::string first_name, std::string las
     this->days_in_course = days_in_course;
     this->degree_program = degree_program;
 
-    std::cout << "Object was created!" << std::endl;
+    //std::cout << "Object was created!" << std::endl;
 }
 
 //TODO: Create getter functions
@@ -39,12 +39,12 @@ void Student::setDaysInCourse(std::vector<int> days_in_course) {this->days_in_co
 void Student::setDegreeProgram(Degree degree_program){this->degree_program = degree_program;};
 
 //TODO: Create Print() function
-void Student::print(Student student) {
-    std::cout << student.getStudentID() << "\t";
-    std::cout << "First Name: " << student.getFirstName() << "\t";
-    std::cout << "Last Name: " << student.getLastName() << "\t";
-    std::cout << "Email: " << student.getEmailAddress() << "\t";
-    std::cout << "Age: " << student.getAge() << "\t";
+void Student::print() {
+    std::cout << student_id << "\t";
+    std::cout << "First Name: " << first_name << "\t";
+    std::cout << "Last Name: " << last_name << "\t";
+    std::cout << "Email: " << email_address << "\t";
+    std::cout << "Age: " << age << "\t";
     std::cout << "daysInCourse: {";
     for (int i = 0; i < days_in_course.size(); i++) {
         if (i > 0) {std::cout << ", ";}
@@ -52,8 +52,8 @@ void Student::print(Student student) {
     }
     std::cout << "}\t";
     std::cout << "Degree: ";
-    if (student.getDegreeProgram() == SECURITY) {std::cout << "SECURITY";}
-    else if (student.getDegreeProgram() == NETWORK) {std::cout << "NETWORK";}
-    else if (student.getDegreeProgram() == SOFTWARE) {std::cout << "SOFTWARE";}
+    if (degree_program == SECURITY) {std::cout << "SECURITY";}
+    else if (degree_program == NETWORK) {std::cout << "NETWORK";}
+    else if (degree_program == SOFTWARE) {std::cout << "SOFTWARE";}
 };
 

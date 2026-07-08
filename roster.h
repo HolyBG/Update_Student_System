@@ -7,7 +7,7 @@
 
 #include "student.h"
 #include <vector>
-#include <string>
+//#include <string>
 
 class Roster {
 private:
@@ -21,11 +21,17 @@ public:
     ~Roster();
 
     //TODO: add() prototype
+    void add(std::string, std::string, std::string, std::string, int, int, int, int, Degree);
     //TODO: remove() prototype
+    void remove(std::string);
     //TODO: printAll() prototype
+    void printAll() const;
     //TODO: printAverageDaysInCourse() prototype
+    void printAverageDaysInCourse(std::string);
     //TODO: printInvalidEmails() prototype
+    void printInvalidEmails();
     //TODO: printByDegreeProgram() prototype
+    void printByDegreeProgram(Degree);
 
 };
 
