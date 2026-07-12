@@ -83,14 +83,51 @@ int main() {
 
     Roster classRoster;
 
-    std::cout << "CLASS ROSTER:\n";
+    // Student Data Table
+    const std::string studentData[] =
 
+    {"A1,John,Smith,John1989@gm ail.com,20,30,35,40,SECURITY",
+
+    "A2,Suzan,Erickson,Erickson_1990@gmailcom,19,50,30,40,NETWORK",
+
+    "A3,Jack,Napoli,The_lawyer99yahoo.com,19,20,40,33,SOFTWARE",
+
+    "A4,Erin,Black,Erin.black@comcast.net,22,50,58,40,SECURITY",
+
+    "A5,Anthony,Huff-Johnson,ahuffj1@wgu.edu,31,45,23,32,SOFTWARE"};
+
+    // Parsing the Data Table
+
+    for (const auto& row : studentData) {
+        std::string person = row;
+        std::vector<std::string> data;
+
+        while (person.find(',') != std::string::npos) {
+            size_t const pos = person.find(',');
+            data.push_back(person.substr(0, pos));
+            person = person.substr(pos + 1);
+        }
+
+        data.push_back(person);
+
+        Degree degree;
+        if (data[8] == "SECURITY") {degree = SECURITY;}
+        else if (data[8] == "SOFTWARE") {degree = SOFTWARE;}
+        else {degree = NETWORK;}
+
+        classRoster.add(data[0],data[1],data[2],data[3],std::stoi(data[4]),std::stoi(data[5]),
+            std::stoi(data[6]),std::stoi(data[7]), degree);
+    }
+
+    std::cout << "CLASS ROSTER:\n";
+    /*
+     * correcting error of hardcoding data instead of parsing the studentData[] table:
     classRoster.add("A1","John","Smith","John1989@gm ail.com",20,30,35,40,SECURITY);
     classRoster.add("A2","Suzan","Erickson","Erickson_1990@gmailcom",19,50,30,40,NETWORK);
     classRoster.add("A3","Jack","Napoli","The_lawyer99yahoo.com",19,20,40,33,SOFTWARE);
     classRoster.add("A4","Erin","Black","Erin.black@comcast.net",22,50,58,40,SECURITY);
     classRoster.add("A5", "Anthony", "Huff-Johnson", "ahuffj1@wgu.edu", 31, 45,23,32, SOFTWARE);
-
+    */
     classRoster.printAll();
 
     std::cout<< "\nINVALID EMAILS:\n";
