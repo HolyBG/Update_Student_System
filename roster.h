@@ -32,6 +32,10 @@ public:
     void printInvalidEmails();
     //TODO: printByDegreeProgram() prototype
     void printByDegreeProgram(Degree);
+    //TODO: getStudentAt getter prototype
+    Student* getStudentAt(size_t);
+    //TODO: Roster Size getter prototype
+    size_t getRosterSize();
 
 };
 

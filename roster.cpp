@@ -69,7 +69,7 @@ void Roster::printAverageDaysInCourse(std::string studentID) {
         }
     }
 
-    std::cout << "The average days in course is: " << average << std::endl;
+    std::cout << "Student " << studentID << " average days in courses is: " << average << std::endl;
 };
 
 //TODO: Create printInvalidEmails()
@@ -92,4 +92,13 @@ void Roster::printByDegreeProgram(Degree degreeProgram) {
             std::cout << std::endl;
         }
     }
+};
+
+//TODO: Create getStudentAt()
+Student* Roster::getStudentAt(size_t index){
+    return classRosterArray.at(index);
+};
+//TODO: Create getRosterSize()
+size_t Roster::getRosterSize() {
+    return classRosterArray.size();
 }

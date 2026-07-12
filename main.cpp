@@ -133,12 +133,18 @@ int main() {
     std::cout<< "\nINVALID EMAILS:\n";
     classRoster.printInvalidEmails();
 
+    std::cout << "\nAverage Days In Courses:\n";
+
+    for (int i = 0; i < classRoster.getRosterSize(); i++) {
+        classRoster.printAverageDaysInCourse(classRoster.getStudentAt(i)->getStudentID());
+    }
+
     std::cout<< "\nPrint By - Degree Program:\n";
     classRoster.printByDegreeProgram(SOFTWARE);
 
     classRoster.remove("A3");
 
-    std::cout << "CLASS ROSTER:\n";
+    std::cout << "\nCLASS ROSTER:\n";
     classRoster.printAll();
 
     classRoster.remove("A3");
