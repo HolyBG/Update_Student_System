@@ -14,7 +14,7 @@ int main() {
      *Test Statements
      std::vector<int> days { 1, 2, 3, 4};
 
-    Student anthony {"A1", "Anthony", "Huff-Johnson", "ahuffj1@wgu.edu", 30, days, SOFTWARE};
+    Student anthony {"A1","Anthony","Huff","ahufj@ecu.edu",30,days,SOFTWARE};
 
     std::cout << "Testing getter -> Student ID: " << anthony.getStudentID() << std::endl;
     std::cout << "Testing getter -> First Name: " << anthony.getFirstName() << std::endl;
@@ -94,7 +94,7 @@ int main() {
 
     "A4,Erin,Black,Erin.black@comcast.net,22,50,58,40,SECURITY",
 
-    "A5,Anthony,Huff-Johnson,ahuffj1@wgu.edu,31,45,23,32,SOFTWARE"};
+    "A5,Kimi,Jackson,military@airforce.mil,31,45,23,32,SOFTWARE"};
 
     // Parsing the Data Table
 
@@ -126,7 +126,7 @@ int main() {
     classRoster.add("A2","Suzan","Erickson","Erickson_1990@gmailcom",19,50,30,40,NETWORK);
     classRoster.add("A3","Jack","Napoli","The_lawyer99yahoo.com",19,20,40,33,SOFTWARE);
     classRoster.add("A4","Erin","Black","Erin.black@comcast.net",22,50,58,40,SECURITY);
-    classRoster.add("A5", "Anthony", "Huff-Johnson", "ahuffj1@wgu.edu", 31, 45,23,32, SOFTWARE);
+    classRoster.add("A5,Kimi,Jackson,military@airforce.mil,31,45,23,32,SOFTWARE");
     */
     classRoster.printAll();
 
